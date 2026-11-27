@@ -7,6 +7,7 @@ import Favorite from "../pages/Favorite";
 import Login from "../pages/Login";
 import Register from "../pages/Register";
 import ArtistDashboard from "../pages/ArtistDashboard";
+import Library from "../pages/Library";
 
 const router = createBrowserRouter([
     {
@@ -32,6 +33,10 @@ const router = createBrowserRouter([
             {
                 path:"artist-dashboard",
                 element:<ArtistDashboard/>
+            },
+            {
+                path:"library",
+                element:<Library/>
             }
         ]
     }

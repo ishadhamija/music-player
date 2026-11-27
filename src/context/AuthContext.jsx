@@ -50,8 +50,17 @@ const AuthContext = ({ children }) => {
       };
     }
   };
+  const logoutUser = () => {
+    localStorage.removeItem("loggedInUser");
+    setLoggedInUser(null);
+  };
+
+  
+
   return (
-    <AuthContextData.Provider value={{ registerUser, loginUser, loggedInUser }}>
+    <AuthContextData.Provider
+      value={{ registerUser, loginUser, loggedInUser, logoutUser }}
+    >
       {children}
     </AuthContextData.Provider>
   );
